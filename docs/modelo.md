@@ -2,11 +2,6 @@
 
 ## Fuente
 
-Reel de Science Visualised, «Quantum Tunneling»,
-https://www.facebook.com/reel/28834671109478991/ (2026-10-04), ~10 s en
-bucle. Infografía 2D: un paquete de ondas cian avanza hacia una barrera
-rectangular roja translúcida, dentro decae sin oscilar (onda evanescente)
-y a la derecha emerge un paquete verde mucho más pequeño (transmitido).
 El original es solo un dibujo, sin números: este proyecto resuelve la
 ecuación de Schrödinger de verdad y mide la transmisión.
 
@@ -68,7 +63,7 @@ están separados. Reflexión R = ∫|ψ|² dx para x < −1,0 nm. Se cumple
 T + R = 0,9999: la probabilidad que queda dentro de la barrera o se
 pierde por los bordes es < 0,01 %.
 
-## Comparación con WKB (la fórmula del reel original)
+## Comparación con WKB
 
 Fórmula del original: T ≈ exp(−2 ∫ sqrt(2m/ħ² (V(x) − E)) dx).
 Para la barrera rectangular: T_WKB = exp(−2κa).

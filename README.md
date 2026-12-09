@@ -1,8 +1,7 @@
 # Túnel cuántico — Reox Lab
 
-Un electrón choca contra una barrera que clásicamente no puede cruzar… y una pequeña parte aparece al otro lado. Este vídeo no es un dibujo: resuelve la ecuación de Schrödinger dependiente del tiempo (split-step de Fourier) y mide la probabilidad de transmisión, comparándola en pantalla con la fórmula WKB del reel original.
+Un electrón choca contra una barrera que clásicamente no puede cruzar… y una pequeña parte aparece al otro lado. Este vídeo no es un dibujo: resuelve la ecuación de Schrödinger dependiente del tiempo (split-step de Fourier) y mide la probabilidad de transmisión, comparándola en pantalla con la fórmula WKB.
 
-Fuente: Science Visualised, «Quantum Tunneling», https://www.facebook.com/reel/28834671109478991/ (2026-10-04).
 
 ## Resultado (v0.1.0)
 
@@ -24,13 +23,13 @@ La WKB simple subestima T en un factor ~5 por dos causas cuantificadas (prefacto
 ## Estructura
 
     src/tunel_cuantico/
-      simulacion.py   Schrödinger por split-step de Fourier + medida de T
-      render.py       Fotogramas 1080×1920 (Matplotlib, Montserrat)
-      musica.py       Música sintetizada (colchón ambiental, 36 s)
-      video.py        Ensamblaje con ffmpeg (H.264 + AAC)
-    tests/            pytest: norma, energía, T contra WKB y exacta,
+      simulacion.py Schrödinger por split-step de Fourier + medida de T
+      render.py Fotogramas 1080×1920 (Matplotlib, Montserrat)
+      musica.py Música sintetizada (colchón ambiental, 36 s)
+      video.py Ensamblaje con ffmpeg (H.264 + AAC)
+    tests/ pytest: norma, energía, T contra WKB y exacta,
                       decaimiento evanescente, bordes, vídeo
-    docs/modelo.md    Modelo, método, medida de T y discrepancias
+    docs/modelo.md Modelo, método, medida de T y discrepancias
     assets/musica.wav Música generada por el proyecto
 
 ## Reproducir
